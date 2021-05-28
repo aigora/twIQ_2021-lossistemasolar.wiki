@@ -13,6 +13,7 @@ Tras el banner aparecen dos opciones:
  -La 2 se trata de una serie de preguntas para poner a prueba los conocimiento del usuario
 
 A continuación vamos a probar la opción 1:
+Aqui nos salen cuatro opciones donde para acceder a cada apartado hay que introducir la letra en mayúscula 
 
 
 
