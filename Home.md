@@ -54,9 +54,13 @@ Una de las tres peculiaridades es que  este apartado posee mas de una curiosidad
 
 En esta ultima imagen, hay dentro de la curiosidad un pequeño juego de palabas para aprender mejor los planetas. Estos vienen descritos con las propiedades básicas en el apartado "P".
 
-![IM9]()
+![IM9](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%209.png?raw=true).
 
+A continuación mostraremos dos imagenes sobres los dos apartados que nos quedan "L" y "C"
 
+![IM10](
+
+![IM11](
 
 
 
