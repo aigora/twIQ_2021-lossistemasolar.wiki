@@ -22,7 +22,7 @@ Aquí nos salen cuatro opciones donde para acceder a cada apartado hay que intro
 Si elejimos cada una de las letras nos llevara a cada apartado correspondiente, donde cada uno esta asociado a un color(El primer apartado lo voy explicar detalladamente paso a paso pero como el resto de están estructuras exactamente igual adjuntare fotos de cada apartado ya completado)
 Elijamos la U:
 
-![IM3]()
+![IM3](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%203.png?raw=true)
 
 Nos encontramos un banner inicial que nos va a aparecer en el resto de apartados ,tras ello nos pone la información relativa a el universo y finalmente nos muestra tres divisiones mas profundas sobre el tema 
 
