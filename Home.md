@@ -50,6 +50,12 @@ si elegimos la opción "S"
 
 Una de las tres peculiaridades es que  este apartado posee mas de una curiosidad seguida puede he de decir que son independientes si no quieres ver la primera te va a preguntar por el resto y en función de lo que se quiera te mostrara o no de la siguiente manera
 
+![IM8](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%208.png?raw=true)
+
+En esta ultima imagen, hay dentro de la curiosidad un pequeño juego de palabas para aprender mejor los planetas. Estos vienen descritos con las propiedades básicas en el apartado "P".
+
+![IM9]()
+
 
 
 
