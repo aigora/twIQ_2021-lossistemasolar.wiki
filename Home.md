@@ -46,6 +46,13 @@ Ahora vamos a retornar a la imagen 2 y os vamos a mostrar las peculiaridades y l
 
 si elegimos la opción "S"
 
+![IM7](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%207.png?raw=true)
+
+Una de las tres peculiaridades es que  este apartado posee mas de una curiosidad seguida puede he de decir que son independientes si no quieres ver la primera te va a preguntar por el resto y en función de lo que se quiera te mostrara o no de la siguiente manera
+
+![IM8]()
+
+![IM9]()
 
 
 
