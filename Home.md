@@ -18,15 +18,23 @@ A continuación vamos a probar la opción 1:
 
 ![IM2](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%202.png?raw=true)
 
-Aquí nos salen cuatro opciones donde para acceder a cada apartado hay que introducir la letra en mayúscula inicial de cada titulo , ya que así nos lo especifica(U , S, L , C ).
+Aquí nos salen cuatro opciones donde para acceder a cada apartado hay que introducir la letra en mayúscula inicial de cada titulo , ya que así nos lo especifica( "U" , "S", "L" , "C" ).
 Si elejimos cada una de las letras nos llevara a cada apartado correspondiente, donde cada uno esta asociado a un color(El primer apartado lo voy explicar detalladamente paso a paso pero como el resto de están estructuras exactamente igual adjuntare fotos de cada apartado ya completado)
-Elijamos la U:
+Elijamos la "U":
 
 ![IM3](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%203.png?raw=true)
 
-Nos encontramos un banner inicial que nos va a aparecer  distinto en el resto de apartados , tras ello nos pone la información relativa al universo y finalmente nos muestra tres divisiones mas profundas (G , S y P) sobre el tema de las cuales vamos a mostrar la G
+Nos encontramos un banner inicial que nos va a aparecer  distinto en el resto de apartados , tras ello nos pone la información relativa al universo y finalmente nos muestra tres divisiones mas profundas ("G" , "S" y "P") sobre el tema de las cuales vamos a mostrar la "G".
 
 ![IM4](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%204.png?raw=true)
+
+Aquí nos poner la información correspondiente a la G y propone la opción de dar a conocer un datos curioso donde si la respuesta introducida es "S" veremos:
+
+![IM5](
+
+y si por el contrario se elige la "N":
+
+![IM6](
 
 
 
