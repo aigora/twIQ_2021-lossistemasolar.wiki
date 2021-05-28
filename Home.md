@@ -1,6 +1,6 @@
 Welcome to the twIQ_2021-lossistemasolar wiki!
 
-En esta wiki lo que encontraras se trata de un video acompañado de un proceso explicativo sobre como funciona nuestro programa.
+En esta wiki lo que encontraras se trata de un video acompañado de un proceso explicativo sobre como funciona nuestro programa:
 https://drive.google.com/file/d/1UPB4dFutItlUqy3U65Kdo2w0Catfudng/view?usp=sharing
 
 En primer lugar te ofrecemos un proceso mas didáctico a través de un enlace en el que podrás ver un video explicativo.
@@ -32,7 +32,7 @@ Nos encontramos un banner inicial que nos va a aparecer  distinto en el resto de
 
 Aquí nos poner la información correspondiente a la G y propone la opción de dar a conocer un datos curioso donde si la respuesta introducida es "S" veremos:
 
-![IM5](
+![IM5](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%205.png?raw=true)
 
 y si por el contrario se elige la "N":
 
