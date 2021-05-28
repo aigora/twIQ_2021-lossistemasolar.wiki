@@ -50,9 +50,7 @@ si elegimos la opción "S"
 
 Una de las tres peculiaridades es que  este apartado posee mas de una curiosidad seguida puede he de decir que son independientes si no quieres ver la primera te va a preguntar por el resto y en función de lo que se quiera te mostrara o no de la siguiente manera
 
-![IM8]()
 
-![IM9]()
 
 
 
