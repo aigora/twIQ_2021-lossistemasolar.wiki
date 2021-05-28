@@ -24,9 +24,11 @@ Elijamos la U:
 
 ![IM3](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%203.png?raw=true)
 
-Nos encontramos un banner inicial que nos va a aparecer en el resto de apartados ,tras ello nos pone la información relativa a el universo y finalmente nos muestra tres divisiones mas profundas sobre el tema 
+Nos encontramos un banner inicial que nos va a aparecer  distinto en el resto de apartados , tras ello nos pone la información relativa al universo y finalmente nos muestra tres divisiones mas profundas (G , S y P) sobre el tema de las cuales vamos a mostrar la G
 
-https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%204.png?raw=true
+![IM4](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%204.png?raw=true)
+
+
 
 
 
