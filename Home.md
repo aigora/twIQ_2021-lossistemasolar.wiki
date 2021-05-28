@@ -26,6 +26,8 @@ Elijamos la U:
 
 Nos encontramos un banner inicial que nos va a aparecer en el resto de apartados ,tras ello nos pone la información relativa a el universo y finalmente nos muestra tres divisiones mas profundas sobre el tema 
 
+https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%204.png?raw=true
+
 
 
 
