@@ -65,6 +65,13 @@ A continuación mostraremos dos imagenes sobres los dos apartados que nos quedan
 Por ultimo queda el juego que se accede a el el la primera pantalla de inicio a través d e introducir un 2.
 Como es la primera vez que nos metemos no aparecerá ningún usuario pero es lo que nos va a pedir inicialmente:
 
+![IM12](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%2012.png?raw=true)
+![IM13](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%2013.png?raw=true)
+![IM14](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%2014.png?raw=true)
+![IM15](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%2015.png?raw=true)
+![IM16](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%2016.png?raw=true)
+
+
 
 
 
