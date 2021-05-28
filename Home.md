@@ -6,7 +6,8 @@ En primer lugar te ofrecemos un proceso mas didáctico a través de un enlace en
 Pero para una explicación mas completa también hemos decidido aportar una serie de imágenes así como el proceso escrito de su funcionamiento.
 
 La primera pantalla que encontraras según inicies el programa será la siguiente:
-![imagen1](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%201.png?raw=true) 
+
+![IM1](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%201.png?raw=true) 
 
 Lo primero que aparece es un banner donde hemos intentado recrear un planeta con estrellas para darle una primera cara al programa.
 Tras el banner aparecen dos opciones:
@@ -14,6 +15,9 @@ Tras el banner aparecen dos opciones:
  -La 2 se trata de una serie de preguntas para poner a prueba los conocimiento del usuario
 
 A continuación vamos a probar la opción 1:
+
+![IM2](https://github.com/aigora/twIQ_2021-lossistemasolar.wiki.git)
+
 Aquí nos salen cuatro opciones donde para acceder a cada apartado hay que introducir la letra en mayúscula inicial de cada titulo , ya que así nos lo especifica(U , S, L , C ).
 Si elejimos cada una de las letras nos llevara a cada apartado correspondiente(El primer apartado lo voy explicar detalladamente paso a paso pero como el resto de estan estructuras exactamente igual adjuntare fotos de cada apartado ya completado)
 Elijamos la U:
