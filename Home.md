@@ -21,7 +21,7 @@ A continuación vamos a probar la opción 1:
 ![IM2](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%202.png?raw=true)
 
 Aquí nos salen cuatro opciones donde para acceder a cada apartado hay que introducir la letra en mayúscula inicial de cada titulo , ya que así nos lo especifica( "U" , "S", "L" , "C" ).
-Si elejimos cada una de las letras nos llevara a cada apartado correspondiente, donde cada uno esta asociado a un color(El primer apartado lo voy explicar detalladamente paso a paso pero como el resto de están estructuras exactamente igual adjuntare fotos de cada apartado ya completado).
+Si elegimos cada una de las letras nos llevara a cada apartado correspondiente, donde cada uno esta asociado a un color(El primer apartado lo voy explicar detalladamente paso a paso pero como el resto de están estructuras exactamente igual adjuntare fotos de cada apartado ya completado).
 Elijamos la "U":
 
 ![IM3](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%203.png?raw=true)
@@ -56,20 +56,34 @@ En esta ultima imagen, hay dentro de la curiosidad un pequeño juego de palabas 
 
 ![IM9](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%209.png?raw=true).
 
-A continuación mostraremos dos imagenes sobres los dos apartados que nos quedan "L" y "C"
+A continuación mostraremos dos imágenes sobres los dos apartados que nos quedan "L" y "C"
 
 ![IM10](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%2010.png?raw=true)
 
-![IM11](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%2011.png?raw=true).
+![IM11](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%2011.png?raw=true)
 
 Por ultimo queda el juego que se accede a el el la primera pantalla de inicio a través d e introducir un 2.
 Como es la primera vez que nos metemos no aparecerá ningún usuario pero es lo que nos va a pedir inicialmente:
 
 ![IM12](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%2012.png?raw=true)
+
+Tras introducir el usuario van a salir 5 preguntas de tipo aleatorias, donde no siempre van a ser las mismas ya que provienen de una batería de 15 preguntas totales.
+
 ![IM13](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%2013.png?raw=true)
+
+He realizado las preguntas tres veces mas para demostrar cual es la verdadera función del fichero , que es ordenar de mayor a menor tanto las puntuaciones como los nombres
+
 ![IM14](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%2014.png?raw=true)
 ![IM15](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%2015.png?raw=true)
+
+Finalmente si elegimos en algún momento la opción de finalizar el programa aparecería la siguiente imagen
+
 ![IM16](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%2016.png?raw=true)
+
+
+***Un saludo y gracias por acceder a n nuestra explicación***
+
+
 
 
 
