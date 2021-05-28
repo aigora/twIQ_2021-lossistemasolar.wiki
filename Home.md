@@ -7,3 +7,16 @@ Pero para una explicación mas completa también hemos decidido aportar una seri
 
 La primera pantalla que encontraras según inicies el programa será la siguiente:
 
+Lo primero que aparece es un banner donde hemos intentado recrear un planeta con estrellas para darle una primera cara al programa.
+Tras el banner aparecen dos opciones:
+ -La 1 lleva al usuario a conocer mas sobre el sistema solar mostrando información
+ -La 2 se trata de una serie de preguntas para poner a prueba los conocimiento del usuario
+
+A continuación vamos a probar la opción 1:
+
+
+
+
+
+
+
