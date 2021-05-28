@@ -58,9 +58,16 @@ En esta ultima imagen, hay dentro de la curiosidad un pequeño juego de palabas 
 
 A continuación mostraremos dos imagenes sobres los dos apartados que nos quedan "L" y "C"
 
-![IM10](
+![IM10](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%2010.png?raw=true)
 
-![IM11](
+![IM11](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%2011.png?raw=true).
+
+Por ultimo queda el juego que se accede a el el la primera pantalla de inicio a través d e introducir un 2.
+Como es la primera vez que nos metemos no aparecerá ningún usuario pero es lo que nos va a pedir inicialmente:
+
+
+
+
 
 
 
