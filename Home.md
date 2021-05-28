@@ -16,7 +16,7 @@ Tras el banner aparecen dos opciones:
 
 A continuación vamos a probar la opción 1:
 
-![IM2](https://github.com/aigora/twIQ_2021-lossistemasolar.wiki.git)
+![IM2](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%202.png?raw=true)
 
 Aquí nos salen cuatro opciones donde para acceder a cada apartado hay que introducir la letra en mayúscula inicial de cada titulo , ya que así nos lo especifica(U , S, L , C ).
 Si elejimos cada una de las letras nos llevara a cada apartado correspondiente(El primer apartado lo voy explicar detalladamente paso a paso pero como el resto de estan estructuras exactamente igual adjuntare fotos de cada apartado ya completado)
