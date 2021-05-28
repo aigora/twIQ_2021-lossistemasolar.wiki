@@ -6,7 +6,7 @@ En primer lugar te ofrecemos un proceso mas didáctico a través de un enlace en
 Pero para una explicación mas completa también hemos decidido aportar una serie de imágenes así como el proceso escrito de su funcionamiento.
 
 La primera pantalla que encontraras según inicies el programa será la siguiente:
-![imagen1]() 
+![imagen1](https://github.com/aigora/twIQ_2021-lossistemasolar/blob/master/imagenes%20wiki/IM%201.png?raw=true) 
 
 Lo primero que aparece es un banner donde hemos intentado recrear un planeta con estrellas para darle una primera cara al programa.
 Tras el banner aparecen dos opciones:
